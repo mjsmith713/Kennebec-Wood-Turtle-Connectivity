@@ -3,7 +3,7 @@
 **Coordinate Reference System:** `NAD83 / UTM Zone 19N (EPSG:26919)`  
 **Author:** Micah Josche (2026)
 
-![Wood Turtle Connectivity & Road-Crossing Risk Map](04_final_layouts/wood_turtle_connectivity_kennebec_2025.png)
+![Wood Turtle Connectivity & Road-Crossing Risk Map](outputs/wood_turtle_connectivity_kennebec_2025.png)
 
 ---
 
